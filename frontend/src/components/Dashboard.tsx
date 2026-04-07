@@ -34,7 +34,7 @@ export default function Dashboard() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
-              <div className="flex-shrink-0">
+              <div className="shrink-0">
                 <div className="h-8 w-8 bg-primary-600 rounded-lg flex items-center justify-center">
                   <span className="text-white font-bold">MA</span>
                 </div>
@@ -94,7 +94,7 @@ export default function Dashboard() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
           <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm p-6 border border-gray-200 dark:border-gray-700">
             <div className="flex items-center">
-              <div className="flex-shrink-0 bg-primary-100 dark:bg-primary-900 rounded-lg p-3">
+              <div className="shrink-0 bg-primary-100 dark:bg-primary-900 rounded-lg p-3">
                 <BanknotesIcon className="h-6 w-6 text-primary-600 dark:text-primary-400" />
               </div>
               <div className="ml-4">
@@ -107,7 +107,7 @@ export default function Dashboard() {
 
           <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm p-6 border border-gray-200 dark:border-gray-700">
             <div className="flex items-center">
-              <div className="flex-shrink-0 bg-green-100 dark:bg-green-900 rounded-lg p-3">
+              <div className="shrink-0 bg-green-100 dark:bg-green-900 rounded-lg p-3">
                 <ArrowTrendingUpIcon className="h-6 w-6 text-green-600 dark:text-green-400" />
               </div>
               <div className="ml-4">
@@ -120,7 +120,7 @@ export default function Dashboard() {
 
           <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm p-6 border border-gray-200 dark:border-gray-700">
             <div className="flex items-center">
-              <div className="flex-shrink-0 bg-red-100 dark:bg-red-900 rounded-lg p-3">
+              <div className="shrink-0 bg-red-100 dark:bg-red-900 rounded-lg p-3">
                 <ArrowTrendingDownIcon className="h-6 w-6 text-red-600 dark:text-red-400" />
               </div>
               <div className="ml-4">
@@ -133,7 +133,7 @@ export default function Dashboard() {
 
           <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm p-6 border border-gray-200 dark:border-gray-700">
             <div className="flex items-center">
-              <div className="flex-shrink-0 bg-purple-100 dark:bg-purple-900 rounded-lg p-3">
+              <div className="shrink-0 bg-purple-100 dark:bg-purple-900 rounded-lg p-3">
                 <CreditCardIcon className="h-6 w-6 text-purple-600 dark:text-purple-400" />
               </div>
               <div className="ml-4">
